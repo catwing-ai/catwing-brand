@@ -24,7 +24,7 @@ from pathlib import Path
 
 import icons
 
-VERSION = "3.2"
+VERSION = "3.2.1"
 BRAND_DIR = Path(__file__).resolve().parents[1]
 PAGES = {
     "home": BRAND_DIR / "index.html",
@@ -600,7 +600,14 @@ def _sec_logos(assets: dict) -> str:
           <p class="logo-file">Use white text on dark backgrounds</p>
         </div>
       </div>
-      <p class="note">Wordmark alone for tight spaces or when the icon is already visible nearby. Outfit Bold, charcoal #1a1a2e on light, white on dark.</p>"""
+      <p class="note">Wordmark alone for tight spaces or when the icon is already visible nearby. Outfit Bold, charcoal #1a1a2e on light, white on dark.</p>
+
+      <h3>Marketing Descriptor</h3>
+      <p>Use the descriptor beneath the wordmark on landing pages and sales decks when the audience needs product context. Use the horizontal lockup for app headers.</p>
+      <div class="logo-card logo-card-light logo-marketing-example">
+        <img src="{wordmark}" alt="Catwing">
+        <p>Inventory decision software</p>
+      </div>"""
 
     return f"""
     <section id="logos">
@@ -619,9 +626,9 @@ def _sec_logos(assets: dict) -> str:
 
       <h3>Construction Rules</h3>
       <ul>
-        <li><strong>Typeface:</strong> Outfit Bold (700), PascalCase &ldquo;Catwing&rdquo;, letter-spacing 4px at 100pt</li>
+        <li><strong>Typeface:</strong> Outfit Bold (700), &ldquo;Catwing&rdquo;, with the font&rsquo;s native kerning and no added tracking</li>
         <li><strong>Clear space:</strong> Minimum = height of the &ldquo;C&rdquo; character on all sides</li>
-        <li><strong>Minimum sizes:</strong> Icon 32px, horizontal lockup 120px width</li>
+        <li><strong>Minimum sizes:</strong> Icon 32px, horizontal lockup 160px wide</li>
         <li><strong>Light text color:</strong> Charcoal #1a1a2e</li>
         <li><strong>Dark text color:</strong> White #ffffff</li>
       </ul>
@@ -645,7 +652,7 @@ def _sec_logos(assets: dict) -> str:
             <li>Use the wing icon at correct proportions</li>
             <li>Maintain clear space = height of the &ldquo;C&rdquo; on all sides</li>
             <li>Use dark variants on dark backgrounds</li>
-            <li>Use icon-only at small sizes (&lt;120px)</li>
+            <li>Use the icon alone when a combined logo would be smaller than its minimum width</li>
             <li>Apply the glow effect on brand gradient backgrounds</li>
           </ul>
         </div>
@@ -669,7 +676,7 @@ def _sec_logos(assets: dict) -> str:
           <tr><td>PNG</td><td>300, 600, 1200px</td><td>Full lockup (presentations, documents)</td></tr>
           <tr><td>PNG</td><td>800&times;400px</td><td>Horizontal lockup (headers, sidebars)</td></tr>
           <tr><td>ICO</td><td>Multi-size</td><td>Browser favicon</td></tr>
-          <tr><td>SVG</td><td>Vector</td><td>Full lockup (scalable, print)</td></tr>
+          <tr><td>SVG</td><td>Vector wordmark, embedded high-resolution wing</td><td>Full lockup (digital and print)</td></tr>
         </tbody>
       </table>
     </section>"""
@@ -856,7 +863,7 @@ def _sec_typography() -> str:
 
       <h3>Letter Spacing</h3>
       <ul>
-        <li><strong>Logo wordmark:</strong> 4px at 100pt</li>
+        <li><strong>Logo wordmark:</strong> Native Outfit kerning</li>
         <li><strong>Sidebar headings:</strong> 0.04em uppercase</li>
         <li><strong>Everything else:</strong> normal</li>
       </ul>

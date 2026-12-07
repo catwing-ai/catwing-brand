@@ -232,6 +232,8 @@ section li { margin-bottom: 0.25rem; }
 }
 .logo-caption { font-weight: 600; font-size: 0.85rem; }
 .logo-file { font-size: 0.75rem; color: var(--guide-text-faint); }
+.logo-marketing-example img { width: 100%; max-width: 240px; display: block; margin-inline: auto; }
+.logo-marketing-example p { margin: 0; font-size: 0.85rem; font-weight: 500; }
 
 /* Dark background showcase */
 .logo-on-dark {
